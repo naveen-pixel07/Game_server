@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.mtd</groupId>
-	<artifactId>ecommerce-app</artifactId>
+	<artifactId>gaming-club-app</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ecommerce-app</name>
-	<description>Demo project for Spring Boot</description>
+	<name>gaming-club-app</name>
+	<description>Gaming Club Management System</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -81,6 +81,7 @@
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
 				<configuration>
+					<mainClass>com.mtd.gaming_club.GamingClubApplication</mainClass>
 					<excludes>
 						<exclude>
 							<groupId>org.projectlombok</groupId>
