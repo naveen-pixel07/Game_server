@@ -5,6 +5,6 @@ RUN mvn clean package -DskipTests
 
 # Runtime stage
 FROM eclipse-temurin:21-jdk-jammy
-COPY --from=build /target/ecommerce-app-0.0.1-SNAPSHOT.jar demo.jar
-EXPOSE 8080
+COPY --from=build /target/gaming-club-app-0.0.1-SNAPSHOT.jar demo.jar
+EXPOSE 8081
 ENTRYPOINT ["java","-jar","demo.jar"]
